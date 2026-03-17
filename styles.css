@@ -1,0 +1,43 @@
+
+.bento-grid {
+    display: grid;
+    gap: 1.5rem; 
+    width: 100%;
+   
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    grid-template-areas: 
+        "hero" "hero2" "hero3" "aside2" 
+        "hero5" "hero4" "aside1" "aside3";
+}
+
+
+@media (min-width: 768px) {
+    .bento-grid {
+        height: 1000px;
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: repeat(3, 1fr);
+        grid-template-areas: 
+            "aside1 hero hero aside2"
+            "aside3 hero2 hero3 aside2"
+            "aside3 hero4 hero5 hero5";
+    }
+}
+
+
+.area-hero   { grid-area: hero; }
+.area-hero2  { grid-area: hero2; }
+.area-hero3  { grid-area: hero3; }
+.area-hero4  { grid-area: hero4; }
+.area-hero5  { grid-area: hero5; }
+.area-aside1 { grid-area: aside1; }
+.area-aside2 { grid-area: aside2; }
+.area-aside3 { grid-area: aside3; }
+
+
+.bg-purple       { background-color: #7C3AED; }
+.bg-purple-light { background-color: #EDE9FE; }
+.bg-orange-light { background-color: #FFF5EB; }
+.bg-yellow-light { background-color: #FFE4B5; }
+.bg-orange       { background-color: #FFD580; }
+.text-purple     { color: #7C3AED; }
